@@ -4,12 +4,11 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { Label } from './ui/label';
-import { useToast } from '../hooks/use-toast';
+import { toast } from 'sonner';
 import { rtInfo } from '../data/mockData';
 import { Phone, Mail, MapPin, Send } from 'lucide-react';
 
 const KontakSection = () => {
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
