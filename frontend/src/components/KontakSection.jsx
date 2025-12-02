@@ -26,8 +26,7 @@ const KontakSection = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     // Mock submission
-    toast({
-      title: "Aspirasi Terkirim!",
+    toast.success("Aspirasi Terkirim!", {
       description: "Terima kasih. Aspirasi Anda akan segera ditindaklanjuti oleh pengurus RT.",
     });
     setFormData({
